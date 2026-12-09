@@ -25,6 +25,11 @@ AIRO는 이 기록을 데이터로 바꿔 치료사의 시간을 다시 아이�
 ## 연혁
 
 **2026**
+- 2026.12 아이로웍스 3.0.0 — 새 디자인 시스템으로 앱 전면 개편
+- 2026.12 함께일하는재단 협약
+- 2026.11 블룸인통합발달센터와 통합 임상 기록 시스템 구축 MOU
+- 2026.11 희노리 아동발달센터 아이로웍스 도입 MOU
+- 2026.10 아이로웍스 2.2 — 녹음 한 번으로 상담 일지 작성
 - 2026.10 아이로웍스 리디자인 준비 착수
 - 2026.09 서비스 주소 airo-works.com 전환
 - 2026.09 발달센터 관리자용 '아이로웍스 기관용' 설계 착수
@@ -55,6 +60,8 @@ AIRO는 이 기록을 데이터로 바꿔 치료사의 시간을 다시 아이�
 
 치료사를 위한 올인원 업무 관리 앱 — iOS · Android · Web
 
+> **3.0.0 업데이트** — 새 디자인 시스템으로 앱 전체를 다시 그렸습니다. 치료 종결 예정일 미리 정하기, 결석 회차 일지 보기, 반복 일정 시간을 바꾸면 출결도 함께 옮기기 등이 더해졌습니다. [업데이트 소식 전체 보기](https://airoworks.notion.site/3c25751058ca8197a548d1ec05de2ad6)
+
 | 기능 | 하는 일 |
 |---|---|
 | 치료일지 | 사진·영상·평가 파일을 함께 기록하고, 이전 회기 일지를 불러와 이어서 작성 |
@@ -66,14 +73,14 @@ AIRO는 이 기록을 데이터로 바꿔 치료사의 시간을 다시 아이�
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screen-home.png" alt="아동 목록 화면" height="360"><br><sub>오늘 치료 아동과 아동 목록</sub></td>
+    <td align="center"><img src="assets/screen-home.png" alt="홈 화면" height="360"><br><sub>오늘 일정과 작성할 일지</sub></td>
     <td align="center"><img src="assets/screen-calendar.png" alt="캘린더 화면" height="360"><br><sub>일정·출결 캘린더</sub></td>
-    <td align="center"><img src="assets/screen-dtt.png" alt="DTT 기록 화면" height="360"><br><sub>DTT 기록</sub></td>
+    <td align="center"><img src="assets/screen-consult.png" alt="상담 녹음 화면" height="360"><br><sub>AI 상담 녹음</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/feature-journal.png" alt="치료일지 작성 화면" width="260"><br><sub>사진·파일과 함께 쓰는 치료일지</sub></td>
-    <td align="center"><img src="assets/feature-recommend.png" alt="AI 치료 활동 추천 화면" width="260"><br><sub>AI 치료 활동 추천</sub></td>
-    <td align="center"><img src="assets/feature-payroll.png" alt="급여 계산 화면" width="260"><br><sub>기관별 예상 급여</sub></td>
+    <td align="center"><img src="assets/screen-polish.png" alt="일지 작성 화면" height="360"><br><sub>AI 일지 자동 완성</sub></td>
+    <td align="center"><img src="assets/screen-plan.png" alt="다음 활동 추천 화면" height="360"><br><sub>AI 다음 활동 추천</sub></td>
+    <td align="center"><img src="assets/screen-salary.png" alt="급여 정보 화면" height="360"><br><sub>기관별 예상 급여</sub></td>
   </tr>
 </table>
 
