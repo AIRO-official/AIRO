@@ -25,6 +25,11 @@ AIRO turns these records into data and gives therapists their time back for the 
 ## Milestones
 
 **2026**
+- 2026.12 AIRO works 3.0.0 — the whole app rebuilt on a new design system
+- 2026.11 Partnership agreement with Work Together Foundation
+- 2026.11 MOU with Bloomin Integrated Development Center to build an integrated clinical records system
+- 2026.11 MOU with Heenori Child Development Center to adopt AIRO works
+- 2026.10 AIRO works 2.2 — counseling notes from a single recording
 - 2026.10 Began preparing the AIRO works redesign
 - 2026.09 Service moved to airo-works.com
 - 2026.09 Began designing AIRO works for Centers, an admin product for developmental centers
@@ -55,6 +60,8 @@ AIRO turns these records into data and gives therapists their time back for the 
 
 An all-in-one workspace app for therapists — iOS · Android · Web
 
+> **3.0.0 update** — We redrew the whole app on a new design system. New in this release: set a planned end date for therapy ahead of time, see journals for missed sessions, and move attendance along when you change the time of a recurring schedule. [See all updates (Korean)](https://airoworks.notion.site/3c25751058ca8197a548d1ec05de2ad6)
+
 | Feature | What it does |
 |---|---|
 | Therapy journal | Record sessions with photos, videos, and assessment files; pick up from the previous session's journal |
@@ -66,14 +73,14 @@ An all-in-one workspace app for therapists — iOS · Android · Web
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screen-home.png" alt="Child list screen" height="360"><br><sub>Today's sessions and child list</sub></td>
+    <td align="center"><img src="assets/screen-home.png" alt="Home screen" height="360"><br><sub>Today's schedule and journals to write</sub></td>
     <td align="center"><img src="assets/screen-calendar.png" alt="Calendar screen" height="360"><br><sub>Schedule & attendance calendar</sub></td>
-    <td align="center"><img src="assets/screen-dtt.png" alt="DTT tracking screen" height="360"><br><sub>DTT tracking</sub></td>
+    <td align="center"><img src="assets/screen-consult.png" alt="Counseling recording screen" height="360"><br><sub>AI counseling recording</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/feature-journal.png" alt="Therapy journal screen" width="260"><br><sub>Journals with photos and files</sub></td>
-    <td align="center"><img src="assets/feature-recommend.png" alt="AI activity recommendation screen" width="260"><br><sub>AI activity recommendations</sub></td>
-    <td align="center"><img src="assets/feature-payroll.png" alt="Pay estimate screen" width="260"><br><sub>Pay estimates by center</sub></td>
+    <td align="center"><img src="assets/screen-polish.png" alt="Journal writing screen" height="360"><br><sub>AI journal completion</sub></td>
+    <td align="center"><img src="assets/screen-plan.png" alt="Next activity recommendation screen" height="360"><br><sub>AI next-activity recommendations</sub></td>
+    <td align="center"><img src="assets/screen-salary.png" alt="Pay info screen" height="360"><br><sub>Pay estimates by center</sub></td>
   </tr>
 </table>
 
