@@ -2,7 +2,7 @@
 
 **KR** | [EN](README.en.md)
 
-<img src="assets/airo-logo.png" alt="AIRO" width="200">
+<img src="assets/airo-logo.svg" alt="AIRO" width="200">
 
 **발달장애 임상 기록 데이터 전환 솔루션**
 
