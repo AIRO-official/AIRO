@@ -60,7 +60,7 @@ AIRO turns these records into data and gives therapists their time back for the 
 
 An all-in-one workspace app for therapists — iOS · Android · Web
 
-> **3.0.0 update** — We redrew the whole app on a new design system. New in this release: set a planned end date for therapy ahead of time, see journals for missed sessions, and move attendance along when you change the time of a recurring schedule. [See all updates (Korean)](https://airoworks.notion.site/3c25751058ca8197a548d1ec05de2ad6)
+> **3.0.0 update** — We redrew the whole app on a new design system. New in this release: set a planned end date for therapy ahead of time, see journals for missed sessions, and move attendance along when you change the time of a recurring schedule. [Read the user guide (Korean)](https://airoworks.notion.site/AIRO-Works-3b95751058ca81bd8a29c0ab4e4ea766)
 
 | Feature | What it does |
 |---|---|
@@ -73,14 +73,21 @@ An all-in-one workspace app for therapists — iOS · Android · Web
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screen-home.png" alt="Home screen" height="360"><br><sub>Today's schedule and journals to write</sub></td>
-    <td align="center"><img src="assets/screen-calendar.png" alt="Calendar screen" height="360"><br><sub>Schedule & attendance calendar</sub></td>
-    <td align="center"><img src="assets/screen-consult.png" alt="Counseling recording screen" height="360"><br><sub>AI counseling recording</sub></td>
+    <td align="center"><img src="assets/screen-home.png" alt="Home screen" height="360"><br><sub>Home — today's to-dos</sub></td>
+    <td align="center"><img src="assets/screen-calendar.png" alt="Calendar screen" height="360"><br><sub>Calendar — schedule & attendance</sub></td>
+    <td align="center"><img src="assets/screen-clienttab.png" alt="Client list screen" height="360"><br><sub>Clients — list & search</sub></td>
+    <td align="center"><img src="assets/screen-records.png" alt="Records screen" height="360"><br><sub>Records — journals & recordings</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="assets/screen-mypage.png" alt="My page screen" height="360"><br><sub>My page — activity & plan</sub></td>
+    <td align="center"><img src="assets/screen-consult.png" alt="Counseling recording screen" height="360"><br><sub>AI counseling recording</sub></td>
     <td align="center"><img src="assets/screen-polish.png" alt="Journal writing screen" height="360"><br><sub>AI journal completion</sub></td>
     <td align="center"><img src="assets/screen-plan.png" alt="Next activity recommendation screen" height="360"><br><sub>AI next-activity recommendations</sub></td>
-    <td align="center"><img src="assets/screen-salary.png" alt="Pay info screen" height="360"><br><sub>Pay estimates by center</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screen-client.png" alt="Client details screen" height="360"><br><sub>Client management — info, goals, assessments</sub></td>
+    <td align="center"><img src="assets/screen-salary.png" alt="Pay info screen" height="360"><br><sub>Pay estimates</sub></td>
+    <td align="center"><img src="assets/screen-widget.png" alt="Home screen widget" height="360"><br><sub>Widget — check your schedule without opening the app</sub></td>
   </tr>
 </table>
 

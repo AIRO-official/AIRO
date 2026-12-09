@@ -60,7 +60,7 @@ AIRO는 이 기록을 데이터로 바꿔 치료사의 시간을 다시 아이�
 
 치료사를 위한 올인원 업무 관리 앱 — iOS · Android · Web
 
-> **3.0.0 업데이트** — 새 디자인 시스템으로 앱 전체를 다시 그렸습니다. 치료 종결 예정일 미리 정하기, 결석 회차 일지 보기, 반복 일정 시간을 바꾸면 출결도 함께 옮기기 등이 더해졌습니다. [업데이트 소식 전체 보기](https://airoworks.notion.site/3c25751058ca8197a548d1ec05de2ad6)
+> **3.0.0 업데이트** — 새 디자인 시스템으로 앱 전체를 다시 그렸습니다. 치료 종결 예정일 미리 정하기, 결석 회차 일지 보기, 반복 일정 시간을 바꾸면 출결도 함께 옮기기 등이 더해졌습니다. [사용설명서 확인하러 가기](https://airoworks.notion.site/AIRO-Works-3b95751058ca81bd8a29c0ab4e4ea766)
 
 | 기능 | 하는 일 |
 |---|---|
@@ -73,14 +73,21 @@ AIRO는 이 기록을 데이터로 바꿔 치료사의 시간을 다시 아이�
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screen-home.png" alt="홈 화면" height="360"><br><sub>오늘 일정과 작성할 일지</sub></td>
-    <td align="center"><img src="assets/screen-calendar.png" alt="캘린더 화면" height="360"><br><sub>일정·출결 캘린더</sub></td>
-    <td align="center"><img src="assets/screen-consult.png" alt="상담 녹음 화면" height="360"><br><sub>AI 상담 녹음</sub></td>
+    <td align="center"><img src="assets/screen-home.png" alt="홈 화면" height="360"><br><sub>홈 — 오늘 할 일</sub></td>
+    <td align="center"><img src="assets/screen-calendar.png" alt="캘린더 화면" height="360"><br><sub>캘린더 — 일정·출결</sub></td>
+    <td align="center"><img src="assets/screen-clienttab.png" alt="대상자 목록 화면" height="360"><br><sub>대상자 — 목록·검색</sub></td>
+    <td align="center"><img src="assets/screen-records.png" alt="기록 화면" height="360"><br><sub>기록 — 일지·녹음 모아 보기</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screen-polish.png" alt="일지 작성 화면" height="360"><br><sub>AI 일지 자동 완성</sub></td>
+    <td align="center"><img src="assets/screen-mypage.png" alt="마이페이지 화면" height="360"><br><sub>마이페이지 — 활동 현황·플랜</sub></td>
+    <td align="center"><img src="assets/screen-consult.png" alt="상담 녹음 화면" height="360"><br><sub>AI 상담 녹음</sub></td>
+    <td align="center"><img src="assets/screen-polish.png" alt="일지 작성 화면" height="360"><br><sub>AI 일지 완성</sub></td>
     <td align="center"><img src="assets/screen-plan.png" alt="다음 활동 추천 화면" height="360"><br><sub>AI 다음 활동 추천</sub></td>
-    <td align="center"><img src="assets/screen-salary.png" alt="급여 정보 화면" height="360"><br><sub>기관별 예상 급여</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screen-client.png" alt="대상자 정보 화면" height="360"><br><sub>대상자 관리 — 정보·목표·평가</sub></td>
+    <td align="center"><img src="assets/screen-salary.png" alt="급여 정보 화면" height="360"><br><sub>예상 급여</sub></td>
+    <td align="center"><img src="assets/screen-widget.png" alt="홈 화면 위젯" height="360"><br><sub>위젯 — 앱 열지 않고 일정 확인</sub></td>
   </tr>
 </table>
 
