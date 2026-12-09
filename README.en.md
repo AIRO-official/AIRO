@@ -2,7 +2,7 @@
 
 [KR](README.md) | **EN**
 
-<img src="assets/airo-logo.png" alt="AIRO" width="200">
+<img src="assets/airo-logo.svg" alt="AIRO" width="200">
 
 **Turning clinical records in developmental disability care into data**
 
