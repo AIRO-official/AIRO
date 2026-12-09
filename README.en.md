@@ -26,7 +26,7 @@ AIRO turns these records into data and gives therapists their time back for the 
 
 **2026**
 - 2026.12 AIRO works 3.0.0 — the whole app rebuilt on a new design system
-- 2026.12 Partnership agreement with Work Together Foundation
+- 2026.11 Partnership agreement with Work Together Foundation
 - 2026.11 MOU with Bloomin Integrated Development Center to build an integrated clinical records system
 - 2026.11 MOU with Heenori Child Development Center to adopt AIRO works
 - 2026.10 AIRO works 2.2 — counseling notes from a single recording
