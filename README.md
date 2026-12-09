@@ -93,10 +93,10 @@ AIRO는 이 기록을 데이터로 바꿔 치료사의 시간을 다시 아이�
 
 <sub>화면 속 이름과 기록은 모두 예시입니다.</sub>
 
-#### 기관용 <img src="https://img.shields.io/badge/Preparing-F0A500" alt="Preparing" height="14">
+#### 기관용 <img src="https://img.shields.io/badge/In_Progress-0969DA" alt="In Progress" height="14">
 
 발달센터 등 기관의 관리자가 소속 치료사의 일정·출결·일지 작성 현황·정산을 한곳에서 보는 웹 관리자 서비스입니다.
-아이로웍스와 같은 데이터 위에서 동작하며, 협력 기관과 시범 도입을 준비하고 있습니다.
+아이로웍스와 같은 데이터 위에서 동작하며, 협력 기관과 시범 도입을 진행하고 있습니다.
 
 ### 멜티 (Mellti) <img src="https://img.shields.io/badge/Ended-8C959F" alt="Ended" height="14">
 
