@@ -93,10 +93,10 @@ An all-in-one workspace app for therapists — iOS · Android · Web
 
 <sub>All names and records in the screenshots are examples.</sub>
 
-#### For centers <img src="https://img.shields.io/badge/Preparing-F0A500" alt="Preparing" height="14">
+#### For centers <img src="https://img.shields.io/badge/In_Progress-0969DA" alt="In Progress" height="14">
 
 A web console where administrators at developmental centers and similar institutions see their therapists' schedules, attendance, journal status, and settlements in one place.
-It runs on the same data as AIRO works, and we are preparing a pilot with partner centers.
+It runs on the same data as AIRO works, and we are running a pilot with partner centers.
 
 ### Mellti <img src="https://img.shields.io/badge/Ended-8C959F" alt="Ended" height="14">
 
